@@ -1,0 +1,5 @@
+{
+  "name": "San Martín Traffic Violations Dashboard",
+  "description": "Interactive dashboard for analyzing traffic violations in the San Martín region from CSV data.",
+  "requestFramePermissions": []
+}
